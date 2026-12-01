@@ -26,102 +26,171 @@ const services = [
   { n: "04", t: "Service na verkoop", d: "Bijstellen, herstellen, reinigen. Ook jaren later staan we voor je klaar." },
 ];
 
+const navLinks = [
+  { href: "#merken", label: "Merken" },
+  { href: "#diensten", label: "Diensten" },
+  { href: "#verhaal", label: "Ons verhaal" },
+  { href: "#contact", label: "Contact" },
+];
+
 function Index() {
   return (
-    <div className="min-h-screen bg-background font-sans text-foreground">
-      <header className="sticky top-0 z-20 border-b border-border/60 bg-background/80 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
-          <a href="#top" className="font-display text-xl font-extrabold tracking-tight">
-            olemans<span className="text-terra">●●</span>
+    <div className="min-h-screen bg-background font-sans font-light text-foreground">
+      <header className="sticky top-0 z-20 border-b border-border bg-background/85 backdrop-blur-md">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-5">
+          <a href="#top" className="font-display text-xl font-medium tracking-tight">
+            Olemans<span className="text-coral">.</span>
           </a>
-          <nav className="hidden gap-8 text-sm font-medium md:flex">
-            <a href="#merken" className="hover:text-terra">Merken</a>
-            <a href="#diensten" className="hover:text-terra">Diensten</a>
-            <a href="#verhaal" className="hover:text-terra">Ons verhaal</a>
-            <a href="#contact" className="hover:text-terra">Contact</a>
+          <nav className="hidden gap-9 text-xs uppercase tracking-[0.18em] md:flex">
+            {navLinks.map((l) => (
+              <a key={l.href} href={l.href} className="text-muted-foreground transition-colors hover:text-coral-deep">
+                {l.label}
+              </a>
+            ))}
           </nav>
-          <a href="#contact" className="rounded-full bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground hover:bg-terra">
+          <a
+            href="#contact"
+            className="rounded-full bg-primary px-6 py-3 text-xs uppercase tracking-[0.18em] text-primary-foreground transition-colors hover:bg-coral-deep hover:text-coral-foreground"
+          >
             Maak een afspraak
           </a>
         </div>
       </header>
 
       <main id="top">
-        <section className="mx-auto grid max-w-7xl gap-10 px-5 pb-16 pt-12 lg:grid-cols-[1.1fr_1fr] lg:items-center lg:pt-20">
+        <section className="mx-auto grid max-w-7xl gap-14 px-5 pb-20 pt-14 lg:grid-cols-[1.05fr_1fr] lg:items-center lg:pt-24">
           <div>
-            <span className="inline-block rounded-full bg-lime px-4 py-1 text-xs font-semibold uppercase tracking-widest text-primary">
+            <p className="flex items-center gap-4 text-xs uppercase tracking-[0.22em] text-coral-deep">
+              <span className="h-px w-10 bg-coral" />
               Familiezaak · 50+ jaar
-            </span>
-            <h1 className="mt-6 font-display text-6xl font-extrabold leading-[0.9] tracking-tight sm:text-8xl">
-              Zie scherp.<br />
-              <span className="italic text-terra">Kijk</span> beter.
-            </h1>
-            <p className="mt-6 max-w-md text-lg text-muted-foreground">
-              Van vader op zoon, met een frisse blik. Topmerken, een eigen werkplaats en advies dat bij jóuw gezicht past.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <a href="#contact" className="rounded-full bg-terra px-7 py-3 font-semibold text-accent-foreground hover:bg-primary">
+            <h1 className="mt-8 font-display text-6xl font-light leading-[1.02] tracking-tight sm:text-8xl">
+              Zie scherp.
+              <br />
+              <span className="italic text-coral">Kijk</span> beter.
+            </h1>
+            <p className="mt-8 max-w-md text-lg text-muted-foreground">
+              Van vader op zoon, met een oog voor detail. Topmerken, een eigen werkplaats en advies dat bij jóuw gezicht past.
+            </p>
+            <div className="mt-10 flex flex-wrap gap-4">
+              <a
+                href="#contact"
+                className="rounded-full bg-primary px-8 py-4 text-xs uppercase tracking-[0.18em] text-primary-foreground transition-colors hover:bg-coral-deep hover:text-coral-foreground"
+              >
                 Boek je oogmeting
               </a>
-              <a href="#merken" className="rounded-full border-2 border-primary px-7 py-3 font-semibold hover:bg-primary hover:text-primary-foreground">
+              <a
+                href="#merken"
+                className="rounded-full border border-coral/40 px-8 py-4 text-xs uppercase tracking-[0.18em] transition-colors hover:border-coral-deep hover:text-coral-deep"
+              >
                 Ontdek de collectie
               </a>
             </div>
           </div>
+
           <div className="relative">
-            <img src={hero} alt="Vrouw met opvallende schildpad-bril" fetchPriority="high" width={1672} height={940}
-              className="aspect-[4/5] w-full rounded-[2rem] object-cover lg:aspect-[4/5]" />
-            <div className="absolute -bottom-6 -left-4 rotate-[-6deg] rounded-2xl bg-primary px-5 py-4 text-primary-foreground shadow-xl">
-              <p className="text-xs uppercase tracking-widest opacity-70">Exclusieve verdeler</p>
-              <p className="font-display text-2xl font-extrabold">Oakley × Gucci</p>
+            <div className="absolute -inset-4 rounded-xl border border-coral/30" aria-hidden="true" />
+            <img
+              src={hero}
+              alt="Vrouw met opvallende schildpad-bril"
+              fetchPriority="high"
+              width={1672}
+              height={940}
+              className="relative aspect-[4/5] w-full rounded-lg object-cover shadow-soft"
+            />
+            <div className="absolute -bottom-8 -left-6 rounded-lg border border-coral/30 bg-card px-6 py-5 shadow-lift">
+              <p className="text-[0.65rem] uppercase tracking-[0.2em] text-muted-foreground">Exclusieve verdeler</p>
+              <p className="mt-1 font-display text-xl font-medium">Oakley × Gucci</p>
             </div>
           </div>
         </section>
 
-        <section id="merken" className="overflow-hidden border-y-2 border-primary bg-lime py-5">
-          <div className="flex w-max animate-[marquee_30s_linear_infinite] gap-12 motion-reduce:animate-none">
-            {[...brands, ...brands].map((b, i) => (
-              <span key={i} className="font-display text-3xl font-extrabold uppercase text-primary">
-                {b} <span className="text-terra">✦</span>
-              </span>
-            ))}
+        <section id="merken" className="border-y border-border bg-secondary/60">
+          <div className="mx-auto max-w-5xl px-5 py-16 text-center">
+            <p className="flex items-center justify-center gap-4 text-xs uppercase tracking-[0.22em] text-coral-deep">
+              <span className="h-px w-10 bg-coral" />
+              Merken die we voeren
+              <span className="h-px w-10 bg-coral" />
+            </p>
+            <ul className="mt-9 flex flex-wrap items-center justify-center gap-x-12 gap-y-6">
+              {brands.map((b) => (
+                <li key={b} className="font-display text-2xl font-light tracking-wide text-foreground/85">
+                  {b}
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
-        <section id="diensten" className="mx-auto max-w-7xl px-5 py-24">
-          <div className="grid gap-12 lg:grid-cols-[1fr_1.4fr]">
+        <section id="diensten" className="mx-auto max-w-7xl px-5 py-28">
+          <div className="grid gap-16 lg:grid-cols-[1fr_1.35fr]">
             <div>
-              <h2 className="font-display text-5xl font-extrabold leading-none tracking-tight">Meer dan<br />een bril.</h2>
-              <img src={frames} alt="Designer monturen op pastel sokkels" loading="lazy" width={1254} height={1254}
-                className="mt-8 aspect-square w-full rounded-[2rem] object-cover" />
+              <p className="flex items-center gap-4 text-xs uppercase tracking-[0.22em] text-coral-deep">
+                <span className="h-px w-10 bg-coral" />
+                Wat we doen
+              </p>
+              <h2 className="mt-6 font-display text-5xl font-light leading-[1.05] tracking-tight">
+                Meer dan
+                <br />
+                een bril.
+              </h2>
+              <div className="relative mt-10">
+                <div className="absolute -inset-3 rounded-xl border border-coral/25" aria-hidden="true" />
+                <img
+                  src={frames}
+                  alt="Designer monturen op pastel sokkels"
+                  loading="lazy"
+                  width={1254}
+                  height={1254}
+                  className="relative aspect-square w-full rounded-lg object-cover shadow-soft"
+                />
+              </div>
             </div>
-            <div className="grid gap-4 sm:grid-cols-2">
+
+            <div className="grid gap-x-12 gap-y-14 sm:grid-cols-2">
               {services.map((s) => (
-                <div key={s.n} className="group rounded-[1.5rem] border-2 border-primary bg-card p-7 transition hover:-translate-y-1 hover:bg-terra hover:text-accent-foreground">
-                  <span className="font-display text-sm font-bold text-terra group-hover:text-accent-foreground">{s.n}</span>
-                  <h3 className="mt-10 font-display text-2xl font-extrabold">{s.t}</h3>
-                  <p className="mt-3 text-sm opacity-80">{s.d}</p>
+                <div key={s.n} className="border-t border-coral/30 pt-6">
+                  <span className="font-display text-sm font-medium tracking-[0.2em] text-coral-deep">{s.n}</span>
+                  <h3 className="mt-6 font-display text-2xl font-light">{s.t}</h3>
+                  <p className="mt-3 text-sm text-muted-foreground">{s.d}</p>
                 </div>
               ))}
             </div>
           </div>
         </section>
 
-        <section id="verhaal" className="bg-primary text-primary-foreground">
-          <div className="mx-auto grid max-w-7xl gap-12 px-5 py-24 lg:grid-cols-2 lg:items-center">
-            <img src={shop} alt="Interieur van de winkel" loading="lazy" width={1448} height={1086}
-              className="aspect-[4/3] w-full rounded-[2rem] object-cover" />
+        <section id="verhaal" className="bg-petrol text-petrol-foreground">
+          <div className="mx-auto grid max-w-7xl gap-14 px-5 py-28 lg:grid-cols-2 lg:items-center">
+            <div className="relative">
+              <div className="absolute -inset-4 rounded-xl border border-coral/30" aria-hidden="true" />
+              <img
+                src={shop}
+                alt="Interieur van de winkel"
+                loading="lazy"
+                width={1448}
+                height={1086}
+                className="relative aspect-[4/3] w-full rounded-lg object-cover"
+              />
+            </div>
             <div>
-              <p className="text-sm uppercase tracking-widest text-lime">Ons verhaal</p>
-              <h2 className="mt-4 font-display text-5xl font-extrabold leading-none">Traditie, maar dan<br />met lef.</h2>
-              <p className="mt-6 text-lg opacity-80">
-                Optiek Olemans is al meer dan 50 jaar een familiezaak. Wat begon bij vader, zet zoon voort — met dezelfde vakkennis en een eigen werkplaats vol moderne machines.
+              <p className="flex items-center gap-4 text-xs uppercase tracking-[0.22em] text-coral">
+                <span className="h-px w-10 bg-coral" />
+                Ons verhaal
               </p>
-              <div className="mt-10 grid grid-cols-3 gap-6 border-t border-primary-foreground/20 pt-8">
+              <h2 className="mt-6 font-display text-5xl font-light leading-[1.05] tracking-tight">
+                Traditie, met
+                <br />
+                <span className="italic text-coral">klasse</span>.
+              </h2>
+              <p className="mt-7 max-w-md text-lg text-petrol-foreground/85">
+                Optiek Olemans is al meer dan 50 jaar een familiezaak. Wat begon bij vader, zet zoon voort — met dezelfde
+                vakkennis en een eigen werkplaats vol moderne machines.
+              </p>
+              <div className="mt-12 grid grid-cols-3 gap-6 border-t border-coral/25 pt-8">
                 {[["50+", "jaar ervaring"], ["2", "generaties"], ["1000+", "monturen"]].map(([a, b]) => (
                   <div key={b}>
-                    <p className="font-display text-4xl font-extrabold text-lime">{a}</p>
-                    <p className="text-sm opacity-70">{b}</p>
+                    <p className="font-display text-4xl font-light text-coral">{a}</p>
+                    <p className="mt-1 text-xs uppercase tracking-[0.16em] text-petrol-foreground/75">{b}</p>
                   </div>
                 ))}
               </div>
@@ -129,13 +198,23 @@ function Index() {
           </div>
         </section>
 
-        <section id="contact" className="mx-auto max-w-7xl px-5 py-24">
-          <div className="rounded-[2.5rem] bg-terra px-8 py-16 text-center text-accent-foreground sm:px-16">
-            <h2 className="font-display text-5xl font-extrabold leading-none sm:text-7xl">Kom eens langs.</h2>
-            <p className="mx-auto mt-6 max-w-lg text-lg opacity-90">
+        <section id="contact" className="mx-auto max-w-7xl px-5 py-28">
+          <div className="relative rounded-xl border border-coral/30 bg-card px-8 py-20 text-center shadow-soft sm:px-16">
+            <p className="flex items-center justify-center gap-4 text-xs uppercase tracking-[0.22em] text-coral-deep">
+              <span className="h-px w-10 bg-coral" />
+              Bezoek ons
+              <span className="h-px w-10 bg-coral" />
+            </p>
+            <h2 className="mt-8 font-display text-5xl font-light leading-[1.05] tracking-tight sm:text-7xl">
+              Kom eens langs.
+            </h2>
+            <p className="mx-auto mt-7 max-w-lg text-lg text-muted-foreground">
               Probeer gerust honderden monturen. Voor een oogmeting maak je best even een afspraak.
             </p>
-            <a href="tel:+3200000000" className="mt-10 inline-block rounded-full bg-primary px-8 py-4 font-semibold text-primary-foreground hover:bg-lime hover:text-primary">
+            <a
+              href="tel:+3200000000"
+              className="mt-12 inline-block rounded-full bg-primary px-10 py-4 text-xs uppercase tracking-[0.18em] text-primary-foreground transition-colors hover:bg-coral-deep hover:text-coral-foreground"
+            >
               Bel voor een afspraak
             </a>
           </div>
@@ -143,8 +222,10 @@ function Index() {
       </main>
 
       <footer className="border-t border-border">
-        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-8 text-sm text-muted-foreground sm:flex-row sm:justify-between">
-          <span className="font-display font-extrabold text-foreground">olemans<span className="text-terra">●●</span></span>
+        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-9 text-xs uppercase tracking-[0.16em] text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
+          <span className="font-display text-sm font-medium normal-case tracking-normal text-foreground">
+            Olemans<span className="text-coral">.</span>
+          </span>
           <span>© {new Date().getFullYear()} Optiek Olemans · Familiezaak sinds 50+ jaar</span>
         </div>
       </footer>
