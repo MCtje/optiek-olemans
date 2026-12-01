@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Facebook } from "lucide-react";
 import hero from "../assets/hero.jpg";
 import frames from "../assets/frames.jpg";
 import shop from "../assets/shop.jpg";
@@ -20,6 +21,8 @@ export const Route = createFileRoute("/")({
 });
 
 const brands = ["Oakley", "Gucci", "Ray-Ban", "Tom Ford", "Prada", "Persol", "Lindberg", "Oliver Peoples"];
+
+const facebookUrl = "https://www.facebook.com/p/Optiek-Olemans-100057101453593/";
 
 const services = [
   { t: "Oogmeting", d: "Een nauwkeurige meting met de nieuwste apparatuur, rustig en zonder haast." },
@@ -251,6 +254,17 @@ function Index() {
             >
               Bel voor een afspraak
             </a>
+            <div className="mt-9">
+              <a
+                href={facebookUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-muted-foreground transition-colors hover:text-coral-deep"
+              >
+                <Facebook className="h-4 w-4" />
+                Volg ons op Facebook
+              </a>
+            </div>
           </div>
         </section>
       </main>
@@ -262,7 +276,18 @@ function Index() {
             alt="Optiek Olemans Filip"
             className="h-36 w-auto self-start sm:self-auto"
           />
-          <span>© {new Date().getFullYear()} Optiek Olemans · Familiezaak sinds 50+ jaar</span>
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-8">
+            <span>© {new Date().getFullYear()} Optiek Olemans · Familiezaak sinds 50+ jaar</span>
+            <a
+              href={facebookUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 transition-colors hover:text-coral-deep"
+            >
+              <Facebook className="h-4 w-4" />
+              Facebook
+            </a>
+          </div>
         </div>
       </footer>
     </div>

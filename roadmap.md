@@ -13,3 +13,4 @@
 - [ ] Echte merkenlijst bevestigen (nu: Oakley, Gucci + zelf toegevoegde namen)
 - [ ] Cijfers ("50+", "2 generaties", "1000+") laten kloppen met de werkelijkheid
 - [x] Nummers bij de diensten (01 t/m 04) weg op vraag van de gebruiker
+- [x] Facebook-pagina gekoppeld in contactblok en footer
