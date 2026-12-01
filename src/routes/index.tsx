@@ -20,7 +20,10 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const brands = ["Oakley", "Gucci", "Ray-Ban", "Tom Ford", "Prada", "Persol", "Lindberg", "Oliver Peoples"];
+const brands = [
+  { name: "Oakley", style: "Sportief & uitgesproken", description: "Een energieke look, met karakter. Voor wie graag zijn eigen richting kiest." },
+  { name: "Gucci", style: "Mode & persoonlijkheid", description: "Opvallende vormen en verfijnde details. Een montuur dat je stijl onderstreept." },
+];
 
 const facebookUrl = "https://www.facebook.com/p/Optiek-Olemans-100057101453593/";
 
@@ -116,17 +119,29 @@ function Index() {
           </div>
         </section>
 
-        <section id="merken" className="border-y border-border bg-secondary/60">
-          <div className="mx-auto max-w-5xl px-5 py-16 text-center">
-            <p className="flex items-center justify-center gap-4 text-xs uppercase tracking-[0.22em] text-coral-deep">
-              <span className="h-px w-10 bg-coral" />
-              Merken die we voeren
-              <span className="h-px w-10 bg-coral" />
-            </p>
-            <ul className="mt-9 flex flex-wrap items-center justify-center gap-x-12 gap-y-6">
-              {brands.map((b) => (
-                <li key={b} className="font-display text-2xl font-light tracking-wide text-foreground/85">
-                  {b}
+        <section id="merken" className="scroll-mt-28 border-y border-border bg-secondary/40">
+          <div className="mx-auto max-w-7xl px-5 py-20 lg:py-24">
+            <div className="grid gap-7 lg:grid-cols-2 lg:items-end lg:gap-16">
+              <div>
+                <p className="flex items-center gap-4 text-xs uppercase tracking-normal text-coral-deep">
+                  <span className="h-px w-10 bg-coral" />
+                  Onze merken
+                </p>
+                <h2 className="mt-6 max-w-lg font-display text-4xl font-light leading-tight tracking-normal sm:text-5xl">
+                  Een montuur dat<br />
+                  <span className="italic text-coral-deep">bij je past.</span>
+                </h2>
+              </div>
+              <p className="max-w-md text-lg text-muted-foreground lg:pb-2">
+                Van sportief tot verfijnd: ontdek verschillende stijlen en vind jouw favoriet. We helpen je graag kiezen, op jouw tempo.
+              </p>
+            </div>
+            <ul className="mt-14 grid gap-10 border-t border-border pt-10 sm:grid-cols-2 sm:gap-16">
+              {brands.map((brand) => (
+                <li key={brand.name}>
+                  <p className="text-xs uppercase tracking-normal text-coral-deep">{brand.style}</p>
+                  <h3 className="mt-3 font-display text-4xl font-light tracking-normal sm:text-5xl">{brand.name}</h3>
+                  <p className="mt-5 max-w-sm text-base leading-relaxed text-muted-foreground">{brand.description}</p>
                 </li>
               ))}
             </ul>
