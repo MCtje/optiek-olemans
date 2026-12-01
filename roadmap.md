@@ -8,7 +8,7 @@
 - [x] Merkenbalk: scrollende balk vervangen door een rustige, klassevolle rij
 - [ ] Eigen foto's van de gebruiker in de site: teamfoto staat in "Ons verhaal"; hero en monturen zijn nog tijdelijke beelden
 - [x] Echte gegevens: adres, telefoon en e-mail (Markt 17, 9160 Lokeren · 09 348 36 43 · filipolemans@skynet.be)
-- [ ] Openingsuren toevoegen
+- [x] Openingsuren toevoegen — overgenomen van de oude site (ma–vr 9u–18u30, za 9u–18u, zo gesloten); nog te bevestigen door de gebruiker
 - [x] Logo: doorgestuurd O+F-monogram (K) in header, footer en tablad-icoontje; gebruiker wil het nu laten staan
 - [x] Merkenblok: rustige redactionele presentatie in plaats van een rij merknamen; alleen Oakley en Gucci van de bestaande website behouden
 - [ ] Merkenblok aanvullen met eigen montuurfoto's — wacht op uploads van de gebruiker

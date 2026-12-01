@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Facebook } from "lucide-react";
 import { collectionBrands } from "../lib/brands";
+import { openingHours } from "../lib/hours";
 import hero from "../assets/hero.jpg";
 import frames from "../assets/frames.jpg";
 import banner from "../assets/banner.jpg.asset.json";
@@ -271,6 +272,17 @@ function Index() {
                   filipolemans@skynet.be
                 </a>
               </div>
+            </div>
+            <div className="mt-10 border-t border-coral/25 pt-8">
+              <p className="text-xs uppercase tracking-[0.18em] text-coral-deep">Openingsuren</p>
+              <ul className="mt-4 flex flex-wrap items-baseline justify-center gap-x-10 gap-y-3 text-sm">
+                {openingHours.map((h) => (
+                  <li key={h.day} className="text-muted-foreground">
+                    <span className="font-display text-base text-foreground">{h.day}</span>
+                    <span className="ml-2">{h.time}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
             <a
               href="tel:+3293483643"
