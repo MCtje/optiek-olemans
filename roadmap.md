@@ -12,7 +12,7 @@
 - [x] Logo: doorgestuurd O+F-monogram (K) in header, footer en tablad-icoontje; gebruiker wil het nu laten staan
 - [x] Merkenblok: rustige redactionele presentatie in plaats van een rij merknamen; alleen Oakley en Gucci van de bestaande website behouden
 - [ ] Merkenblok aanvullen met eigen montuurfoto's — wacht op uploads van de gebruiker
-- [ ] Echte merkenlijst bevestigen — wacht op de gebruiker; nu alleen Oakley en Gucci, bevestigd via de bestaande website
+- [x] Alle 29 merken overgenomen van https://www.optiekolemans.com/monturen/; Oakley en Gucci uitgelicht, overige merken rustig in kolommen
 - [ ] Cijfers ("50+", "2 generaties", "1000+") laten kloppen met de werkelijkheid
 - [x] Nummers bij de diensten (01 t/m 04) weg op vraag van de gebruiker
 - [x] Facebook-pagina gekoppeld in contactblok en footer

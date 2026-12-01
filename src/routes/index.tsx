@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Facebook } from "lucide-react";
+import { collectionBrands } from "../lib/brands";
 import hero from "../assets/hero.jpg";
 import frames from "../assets/frames.jpg";
 import banner from "../assets/banner.jpg.asset.json";
@@ -145,6 +146,14 @@ function Index() {
                 </li>
               ))}
             </ul>
+            <div className="mt-12 border-t border-border pt-8">
+              <p className="text-xs uppercase tracking-normal text-coral-deep">Ook in onze collectie</p>
+              <ul className="mt-6 grid grid-cols-2 gap-x-6 gap-y-4 sm:grid-cols-3 lg:grid-cols-4">
+                {collectionBrands.filter((name) => !brands.some((brand) => brand.name === name)).map((name) => (
+                  <li key={name} className="min-w-0 break-words text-base text-muted-foreground">{name}</li>
+                ))}
+              </ul>
+            </div>
           </div>
         </section>
 

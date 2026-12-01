@@ -30,3 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Keep separate CDN logo assets for the symbol and full name, with a square raster favicon in public, so each placement remains legible at its intended size.
+- Keep the verified assortment in a shared browser-safe data module so its completeness can be tested independently of presentation.
