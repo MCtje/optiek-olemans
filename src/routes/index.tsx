@@ -2,6 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import hero from "../assets/hero.jpg";
 import frames from "../assets/frames.jpg";
 import shop from "../assets/shop.jpg";
+import logoMark from "../assets/logo-mark.png.asset.json";
+import logoLockup from "../assets/logo-lockup.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -38,8 +40,14 @@ function Index() {
     <div className="min-h-screen bg-background font-sans font-light text-foreground">
       <header className="sticky top-0 z-20 border-b border-border bg-background/85 backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-5">
-          <a href="#top" className="font-display text-xl font-medium tracking-tight">
-            Olemans<span className="text-coral">.</span>
+          <a href="#top" className="flex items-center gap-3">
+            <img src={logoMark.url} alt="" aria-hidden className="h-8 w-auto" />
+            <span className="font-display text-lg leading-none tracking-tight">
+              Optiek Olemans
+              <span className="mt-1 block text-[10px] uppercase tracking-[0.28em] text-coral-deep">
+                Filip
+              </span>
+            </span>
           </a>
           <nav className="hidden gap-9 text-xs uppercase tracking-[0.18em] md:flex">
             {navLinks.map((l) => (
@@ -223,9 +231,11 @@ function Index() {
 
       <footer className="border-t border-border">
         <div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-9 text-xs uppercase tracking-[0.16em] text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-          <span className="font-display text-sm font-medium normal-case tracking-normal text-foreground">
-            Olemans<span className="text-coral">.</span>
-          </span>
+          <img
+            src={logoLockup.url}
+            alt="Optiek Olemans Filip"
+            className="h-28 w-auto"
+          />
           <span>© {new Date().getFullYear()} Optiek Olemans · Familiezaak sinds 50+ jaar</span>
         </div>
       </footer>
