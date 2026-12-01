@@ -2,8 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import hero from "../assets/hero.jpg";
 import frames from "../assets/frames.jpg";
 import shop from "../assets/shop.jpg";
-import logoMark from "../assets/logo-mark.png.asset.json";
-import logoLockup from "../assets/logo-lockup.png.asset.json";
+import logoMark from "../assets/logo-k-symbol.png.asset.json";
+import logoLockup from "../assets/logo-k-full.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -261,7 +261,7 @@ function Index() {
           <img
             src={logoLockup.url}
             alt="Optiek Olemans Filip"
-            className="h-28 w-auto"
+            className="h-36 w-auto self-start sm:self-auto"
           />
           <span>© {new Date().getFullYear()} Optiek Olemans · Familiezaak sinds 50+ jaar</span>
         </div>

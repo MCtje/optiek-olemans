@@ -9,6 +9,6 @@
 - [ ] Eigen foto's van de gebruiker in de site (tijdelijke beelden nog aanwezig)
 - [x] Echte gegevens: adres, telefoon en e-mail (Markt 17, 9160 Lokeren · 09 348 36 43 · filipolemans@skynet.be)
 - [ ] Openingsuren toevoegen
-- [x] Logo: oog-icoon (J) in header, footer en tablad-icoontje
+- [x] Logo: doorgestuurd O+F-monogram (K) in header, footer en tablad-icoontje; gebruiker wil het nu laten staan
 - [ ] Echte merkenlijst bevestigen (nu: Oakley, Gucci + zelf toegevoegde namen)
 - [ ] Cijfers ("50+", "2 generaties", "1000+") laten kloppen met de werkelijkheid

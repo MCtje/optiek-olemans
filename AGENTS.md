@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep separate CDN logo assets for the symbol and full name, with a square raster favicon in public, so each placement remains legible at its intended size.
