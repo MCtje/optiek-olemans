@@ -1,0 +1,1 @@
+- [ ] Tijdelijke foto's vervangen door eigen foto's van de gebruiker (wacht op upload)
