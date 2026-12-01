@@ -12,3 +12,4 @@
 - [x] Logo: doorgestuurd O+F-monogram (K) in header, footer en tablad-icoontje; gebruiker wil het nu laten staan
 - [ ] Echte merkenlijst bevestigen (nu: Oakley, Gucci + zelf toegevoegde namen)
 - [ ] Cijfers ("50+", "2 generaties", "1000+") laten kloppen met de werkelijkheid
+- [x] Nummers bij de diensten (01 t/m 04) weg op vraag van de gebruiker

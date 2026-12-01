@@ -22,10 +22,10 @@ export const Route = createFileRoute("/")({
 const brands = ["Oakley", "Gucci", "Ray-Ban", "Tom Ford", "Prada", "Persol", "Lindberg", "Oliver Peoples"];
 
 const services = [
-  { n: "01", t: "Oogmeting", d: "Een nauwkeurige meting met de nieuwste apparatuur, rustig en zonder haast." },
-  { n: "02", t: "Eigen werkplaats", d: "Wij slijpen en monteren zelf, met de modernste machines en technieken." },
-  { n: "03", t: "Snelle levering", d: "Grote voorraad glazen. Speciale glazen? Die hebben we snel binnen." },
-  { n: "04", t: "Service na verkoop", d: "Bijstellen, herstellen, reinigen. Ook jaren later staan we voor je klaar." },
+  { t: "Oogmeting", d: "Een nauwkeurige meting met de nieuwste apparatuur, rustig en zonder haast." },
+  { t: "Eigen werkplaats", d: "Wij slijpen en monteren zelf, met de modernste machines en technieken." },
+  { t: "Snelle levering", d: "Grote voorraad glazen. Speciale glazen? Die hebben we snel binnen." },
+  { t: "Service na verkoop", d: "Bijstellen, herstellen, reinigen. Ook jaren later staan we voor je klaar." },
 ];
 
 const navLinks = [
@@ -157,9 +157,8 @@ function Index() {
 
             <div className="grid gap-x-12 gap-y-14 sm:grid-cols-2">
               {services.map((s) => (
-                <div key={s.n} className="border-t border-coral/30 pt-6">
-                  <span className="font-display text-sm font-medium tracking-[0.2em] text-coral-deep">{s.n}</span>
-                  <h3 className="mt-6 font-display text-2xl font-light">{s.t}</h3>
+                <div key={s.t} className="border-t border-coral/30 pt-6">
+                  <h3 className="font-display text-2xl font-light">{s.t}</h3>
                   <p className="mt-3 text-sm text-muted-foreground">{s.d}</p>
                 </div>
               ))}
