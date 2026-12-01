@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Facebook } from "lucide-react";
 import hero from "../assets/hero.jpg";
 import frames from "../assets/frames.jpg";
-import shop from "../assets/shop.jpg";
+import banner from "../assets/banner.jpg.asset.json";
 import logoMark from "../assets/logo-k-symbol.png.asset.json";
 import logoLockup from "../assets/logo-k-full.png.asset.json";
 
@@ -174,12 +174,12 @@ function Index() {
             <div className="relative">
               <div className="absolute -inset-4 rounded-xl border border-coral/30" aria-hidden="true" />
               <img
-                src={shop}
-                alt="Interieur van de winkel"
+                src={banner.url}
+                alt="Het team van Optiek Olemans"
                 loading="lazy"
-                width={1448}
-                height={1086}
-                className="relative aspect-[4/3] w-full rounded-lg object-cover"
+                width={1500}
+                height={803}
+                className="relative aspect-[1500/803] w-full rounded-lg object-cover"
               />
             </div>
             <div>
