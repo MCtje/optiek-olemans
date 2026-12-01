@@ -2,7 +2,7 @@
 
 - [x] Huisstijl: stijlvol en klassevol (crème, diepgroen, messing, elegante serif)
 - [x] Zaak verjongen: jongere kleuren + lossere toon (koraal, blauwgroen, crème)
-- [ ] Andere foto op de gemarkeerde plek (gebruiker markeerde een foto in de preview)
+- [ ] Andere foto in het blok "Ons verhaal" (nu tijdelijke AI-interieurfoto); gebruiker gevraagd om een eigen foto
 - [x] Logo zonder ringen: woordmerk-versies, gebruiker kiest
 - [x] Gekozen logo (O en F samen) in header en footer + favicon
 - [x] Merkenbalk: scrollende balk vervangen door een rustige, klassevolle rij
