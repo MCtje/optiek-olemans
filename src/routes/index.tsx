@@ -219,8 +219,35 @@ function Index() {
             <p className="mx-auto mt-7 max-w-lg text-lg text-muted-foreground">
               Probeer gerust honderden monturen. Voor een oogmeting maak je best even een afspraak.
             </p>
+            <div className="mt-12 flex flex-col items-center gap-8 text-sm sm:flex-row sm:justify-center sm:gap-14">
+              <div>
+                <p className="text-xs uppercase tracking-[0.18em] text-coral-deep">Adres</p>
+                <p className="mt-2 font-display text-xl font-light text-foreground">Markt 17</p>
+                <p className="font-display text-xl font-light text-foreground">9160 Lokeren</p>
+              </div>
+              <span className="hidden h-14 w-px bg-coral/30 sm:block" />
+              <div>
+                <p className="text-xs uppercase tracking-[0.18em] text-coral-deep">Telefoon</p>
+                <a
+                  href="tel:+3293483643"
+                  className="mt-2 block font-display text-xl font-light text-foreground transition-colors hover:text-coral-deep"
+                >
+                  09 348 36 43
+                </a>
+              </div>
+              <span className="hidden h-14 w-px bg-coral/30 sm:block" />
+              <div>
+                <p className="text-xs uppercase tracking-[0.18em] text-coral-deep">E-mail</p>
+                <a
+                  href="mailto:filipolemans@skynet.be"
+                  className="mt-2 block font-display text-xl font-light text-foreground transition-colors hover:text-coral-deep"
+                >
+                  filipolemans@skynet.be
+                </a>
+              </div>
+            </div>
             <a
-              href="tel:+3200000000"
+              href="tel:+3293483643"
               className="mt-12 inline-block rounded-full bg-primary px-10 py-4 text-xs uppercase tracking-[0.18em] text-primary-foreground transition-colors hover:bg-coral-deep hover:text-coral-foreground"
             >
               Bel voor een afspraak
