@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "50820e8a-91bb-4da0-9c0a-0dcc20b5cc8f",
-  "project_id": "e65a5223-f8c7-44e0-9bec-b084456264b0",
-  "url": "/__l5e/assets-v1/50820e8a-91bb-4da0-9c0a-0dcc20b5cc8f/logo-k-symbol.png",
-  "r2_key": "a/v1/e65a5223-f8c7-44e0-9bec-b084456264b0/50820e8a-91bb-4da0-9c0a-0dcc20b5cc8f/logo-k-symbol.png",
-  "original_filename": "logo-k-symbol.png",
-  "size": 32664,
   "content_type": "image/png",
-  "created_at": "2026-12-01T19:04:11Z"
+  "created_at": "2026-12-01T19:04:11Z",
+  "original_filename": "logo-k-symbol.png",
+  "project_id": "fec8d79f-9521-46f1-a55a-98e0879e9da3",
+  "r2_key": "a/v1/fec8d79f-9521-46f1-a55a-98e0879e9da3/50820e8a-91bb-4da0-9c0a-0dcc20b5cc8f/logo-k-symbol.png",
+  "size": 32664,
+  "url": "/__l5e/assets-v1/50820e8a-91bb-4da0-9c0a-0dcc20b5cc8f/logo-k-symbol.png",
+  "version": 1
 }

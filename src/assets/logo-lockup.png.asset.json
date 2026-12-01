@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "db71e1cc-16b5-42c6-8b6d-b25795735dec",
-  "project_id": "e65a5223-f8c7-44e0-9bec-b084456264b0",
-  "url": "/__l5e/assets-v1/db71e1cc-16b5-42c6-8b6d-b25795735dec/logo-lockup.png",
-  "r2_key": "a/v1/e65a5223-f8c7-44e0-9bec-b084456264b0/db71e1cc-16b5-42c6-8b6d-b25795735dec/logo-lockup.png",
-  "original_filename": "logo-lockup.png",
-  "size": 280046,
   "content_type": "image/png",
-  "created_at": "2026-12-01T18:52:33Z"
+  "created_at": "2026-12-01T18:52:33Z",
+  "original_filename": "logo-lockup.png",
+  "project_id": "fec8d79f-9521-46f1-a55a-98e0879e9da3",
+  "r2_key": "a/v1/fec8d79f-9521-46f1-a55a-98e0879e9da3/db71e1cc-16b5-42c6-8b6d-b25795735dec/logo-lockup.png",
+  "size": 280046,
+  "url": "/__l5e/assets-v1/db71e1cc-16b5-42c6-8b6d-b25795735dec/logo-lockup.png",
+  "version": 1
 }
